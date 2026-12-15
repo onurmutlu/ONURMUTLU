@@ -8,7 +8,7 @@
 
 `Python` · `FastAPI` · `TypeScript` · `Next.js` · `Claude` · `Telegram Bot API` · `Stars` · `Mini Apps` · `Solidity`
 
-[Telegram](https://t.me/SiyahKare) · [LinkedIn](https://www.linkedin.com/in/onurbulutmutlu/) · [Email](mailto:onurmutlu@gmail.com)
+[siyahkare.com](https://siyahkare.com) · [Telegram](https://t.me/SiyahKare) · [LinkedIn](https://www.linkedin.com/in/onurbulutmutlu/) · [Email](mailto:onurmutlu@gmail.com)
 
 </div>
 
@@ -22,7 +22,7 @@
 | **[Vekil](https://github.com/onurmutlu/vekil)** | AI assistant that answers customers from a business's own Telegram account and hands off to the owner when needed | Telegram Business · Claude · Stars subscriptions |
 | **[Stars Mini App Kit](https://github.com/onurmutlu/stars)** | Ready-made shop for selling digital products and subscriptions inside Telegram | Mini Apps · Telegram Stars · FastAPI |
 | **[Okoshko](https://github.com/SiyahKare/okoshko)** · [live](https://okoshko.siyahkare.workers.dev) | AI front desk for small businesses, with a multilingual demo (RU / EN / TR) | Cloudflare Workers · OpenAI-compatible APIs · Yandex AI Studio ready |
-| **[GavatCore](https://github.com/onurmutlu/gavatcore)** | Telegram automation and bot management platform | Python · Telethon · FastAPI |
+| **[YahyaKaptanUsta](https://github.com/SiyahKare/yahyakaptanusta)** | Site for finding tradespeople and booking moving help, with a request form and CRM panel | Next.js · PostgreSQL · Vercel |
 
 ---
 
