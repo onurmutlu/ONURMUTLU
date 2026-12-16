@@ -19,7 +19,7 @@
 | Project | What it does | Built with |
 |---|---|---|
 | **[SoruPilot](https://github.com/onurmutlu/sorupilot)** · [sorupilot.siyahkare.com](https://sorupilot.siyahkare.com) | Drafts AI answers to Trendyol customer questions; the seller approves them in Telegram | FastAPI · Claude · Trendyol Partner API |
-| **[Vekil](https://github.com/onurmutlu/vekil)** · [vekil.siyahkare.com](https://vekil.siyahkare.com) | AI assistant that answers customers from a business's own Telegram account and hands off to the owner when needed | Telegram Business · Claude · Stars subscriptions |
+| **[Mabeyn](https://github.com/onurmutlu/vekil)** · [vekil.siyahkare.com](https://vekil.siyahkare.com) | AI assistant that answers customers on Telegram Business, WhatsApp and Instagram DM, and hands off to the owner when needed (formerly Vekil) | Telegram Business · Claude · Stars subscriptions |
 | **[Stars Mini App Kit](https://github.com/onurmutlu/stars)** · [stars.siyahkare.com](https://stars.siyahkare.com) | Ready-made shop for selling digital products and subscriptions inside Telegram | Mini Apps · Telegram Stars · FastAPI |
 | **[Okoshko](https://github.com/SiyahKare/okoshko)** · [okoshko.siyahkare.com](https://okoshko.siyahkare.com) | AI front desk for small businesses, with a multilingual demo (RU / EN / TR) | Cloudflare Workers · OpenAI-compatible APIs · Yandex AI Studio ready |
 | **[YahyaKaptanUsta](https://github.com/SiyahKare/yahyakaptanusta)** · [yahyakaptanusta.siyahkare.com](https://yahyakaptanusta.siyahkare.com) | Site for finding tradespeople and booking moving help, with a request form and CRM panel | Next.js · PostgreSQL · Vercel |
