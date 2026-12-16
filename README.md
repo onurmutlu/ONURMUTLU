@@ -28,7 +28,7 @@ AI assistants, Telegram commerce and Web3 experiments, built end to end at **[Si
 | | | Stage |
 |---|---|---|
 | **[SoruPilot](https://github.com/onurmutlu/sorupilot)** | Drafts answers to Trendyol customer questions. The seller approves them from Telegram. [Site](https://sorupilot.siyahkare.com) | Building |
-| **[Mabeyn](https://github.com/onurmutlu/mabeyn)** | Answers a business's customers on Telegram, WhatsApp and Instagram, and hands over when it should. [Site](https://vekil.siyahkare.com) | Building |
+| **[Mabeyn](https://github.com/onurmutlu/mabeyn)** | Answers a business's customers on Telegram, WhatsApp and Instagram, and hands over when it should. [Site](https://mabeyn.siyahkare.com) | Building |
 | **[Okoshko](https://github.com/SiyahKare/okoshko)** | AI front desk for small businesses, in Russian, English and Turkish. [Try it](https://okoshko.siyahkare.com) | Live |
 
 ### ◼ Commerce
