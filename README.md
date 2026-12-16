@@ -27,17 +27,17 @@ AI assistants, Telegram commerce and Web3 experiments, built end to end at **[Si
 
 | | | Stage |
 |---|---|---|
-| **[SoruPilot](https://github.com/onurmutlu/sorupilot)** | Drafts answers to Trendyol customer questions. The seller approves them from Telegram. | Building |
-| **[Mabeyn](https://github.com/onurmutlu/vekil)** | Answers a business's customers on Telegram, WhatsApp and Instagram, and hands over when it should. | Building |
-| **[Okoshko](https://github.com/SiyahKare/okoshko)** | AI front desk for small businesses, in Russian, English and Turkish. [Try it](https://okoshko.siyahkare.workers.dev) | Live |
+| **[SoruPilot](https://github.com/onurmutlu/sorupilot)** | Drafts answers to Trendyol customer questions. The seller approves them from Telegram. [Site](https://sorupilot.siyahkare.com) | Building |
+| **[Mabeyn](https://github.com/onurmutlu/vekil)** | Answers a business's customers on Telegram, WhatsApp and Instagram, and hands over when it should. [Site](https://vekil.siyahkare.com) | Building |
+| **[Okoshko](https://github.com/SiyahKare/okoshko)** | AI front desk for small businesses, in Russian, English and Turkish. [Try it](https://okoshko.siyahkare.com) | Live |
 
 ### ◼ Commerce
 
 | | | Stage |
 |---|---|---|
-| **[Stars Mini App Kit](https://github.com/onurmutlu/stars)** | A shop for digital goods and subscriptions, inside Telegram. | Building |
-| **[YahyaKaptanUsta](https://github.com/SiyahKare/yahyakaptanusta)** | Finding tradespeople and booking moving help, with requests tracked in a CRM. | Building |
-| **[YayınEvi](https://github.com/onurmutlu/yayinevi)** | Micro-streamers meet brands on a pay-per-sale model. [Demo](https://onurmutlu.github.io/yayinevi/) | Building |
+| **[Stars Mini App Kit](https://github.com/onurmutlu/stars)** | A shop for digital goods and subscriptions, inside Telegram. [Site](https://stars.siyahkare.com) | Building |
+| **[YahyaKaptanUsta](https://github.com/SiyahKare/yahyakaptanusta)** | Finding tradespeople and booking moving help, with requests tracked in a CRM. [Site](https://yahyakaptanusta.siyahkare.com) | Building |
+| **[YayınEvi](https://github.com/onurmutlu/yayinevi)** | Micro-streamers meet brands on a pay-per-sale model. [Demo](https://yayinevi.siyahkare.com) | Building |
 
 <br>
 
@@ -47,9 +47,9 @@ Where ideas are tested before they are promised. Research and experiments, not o
 
 | | |
 |---|---|
-| **Markets and data** | [LeviBot](https://github.com/SiyahKare/levibot) · [LeviBet](https://github.com/SiyahKare/levibet) · [SamiAbi](https://github.com/SiyahKare/samiabi) · [SOLRADAR](https://github.com/onurmutlu/solradar) (devnet) |
-| **Web3 and games** | [PokerVerse](https://github.com/SiyahKare/pokerverse) · [SeferVerse 1789](https://github.com/SiyahKare/seferverse-1789) |
-| **Systems** | [ECHO.OS](https://github.com/onurmutlu/echo-os) · [Industrial Automation](https://github.com/SiyahKare/industrial-automation-mvp) · [NotebookPro](https://github.com/SiyahKare/notebookpro-logic-simulator) |
+| **Markets and data** | [LeviBot](https://github.com/SiyahKare/levibot) [↗](https://levibot.siyahkare.com) · [LeviBet](https://github.com/SiyahKare/levibet) [↗](https://levibet.siyahkare.com) · [SamiAbi](https://github.com/SiyahKare/samiabi) [↗](https://samiabi.siyahkare.com) · [SOLRADAR](https://github.com/onurmutlu/solradar) (devnet) |
+| **Web3 and games** | [PokerVerse](https://github.com/SiyahKare/pokerverse) [↗](https://pokerverse.siyahkare.com) · [SeferVerse 1789](https://github.com/SiyahKare/seferverse-1789) [↗](https://seferverse1789.siyahkare.com) |
+| **Systems** | [ECHO.OS](https://github.com/onurmutlu/echo-os) [↗](https://echo.siyahkare.com) · [Industrial Automation](https://github.com/SiyahKare/industrial-automation-mvp) [↗](https://otomasyon.siyahkare.com) · [NotebookPro](https://github.com/SiyahKare/notebookpro-logic-simulator) [↗](https://notebookpro.siyahkare.com) |
 
 <br>
 
