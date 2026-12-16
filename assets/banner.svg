@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-label="Onur Mutlu, founder of SiyahKare">
+  <rect width="1200" height="300" rx="18" fill="#08080a"/>
+  <rect x="88" y="90" width="120" height="120" rx="6" fill="#000" stroke="#22d3ee" stroke-width="3"/>
+  <rect x="176" y="178" width="14" height="14" fill="#22d3ee"/>
+  <g font-family="Helvetica Neue, Helvetica, Arial, sans-serif">
+    <text x="260" y="142" font-size="58" font-weight="700" letter-spacing="10" fill="#fafafa">ONUR MUTLU</text>
+    <text x="262" y="184" font-size="21" letter-spacing="6" fill="#22d3ee">FOUNDER · SIYAHKARE</text>
+    <text x="262" y="220" font-size="21" fill="#a1a1aa">AI that knows when to answer, and when to hand over.</text>
+  </g>
+</svg>
